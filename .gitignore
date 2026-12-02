@@ -1,0 +1,37 @@
+# Audio & Music Files
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.m4a
+*.wma
+*.opus
+*.alac
+*.aiff
+
+# Dependencies & Build Outputs
+node_modules/
+.dart_tool/
+build/
+.gradle/
+dist/
+coverage/
+
+# IDE & Editor Settings
+.idea/
+.vscode/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs, Temporary & OS Files
+*.log
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
